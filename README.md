@@ -1,93 +1,90 @@
-# emurepair
+# Emulsion Volume Cell Repair (Condor Batch Workflow)
 
+This repository contains all scripts and instructions to batch-repair emulsion volume cells using FEDRA and Condor.
 
+## Based on the tutorial for single volume cell repair 
+https://codimd.web.cern.ch/UBgwqCuoTj-4QGRt5Y8VLA#
 
-## Getting started
+## Contents
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+| File/Dir | Description |
+|----------|-------------|
+| `quality_checkers/` | All scripts from FEDRA for quality checks of tracking, mosaic, alignment. They will be copied to each repaired cell to quality check after repair. |
+| `quality_checkers/check_t_all.sh` | Produce for all cells tracking plots tr.png |
+| `brick_status.py` | Generates brick status table based ONLY on cell *.cp, *.mos filesize (adjusted to brick). This coincides most of the times with the actual issue seen in tr.png plots - Color coded (red: critical, orange: medium, yellow: slight) |
+| `requirements.txt` | Python dependencies for `brick_status.py` |
+| `run_repair.sh` | Core job script for condor, calls proc_repair.sh |
+| `tar_cells.sh` | Creates `.tar.gz` inputs from raw cells in EOS |
+| `red.csv` | CSV with `cell,broken_plates` - critical level|
+| `orange.csv` | CSV with `cell,broken_plates` - medium level|
+| `yellow.csv` | CSV with `cell,broken_plates` - low level|
+| `cells_to_repair.csv` | CSV with `cell,broken_plates` you can make your own `cells_to_repair.csv` to use for your repair condor job|
+| `generate_repair.sh` | Generates `repair.sub` condor submit file, based on `cells_to_repair.csv` |
+| `repair.sub` | The job to commit on condor for all the selected broken cells|
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## Procedure
+If you already know what to repair go to step 2.
+### 1. Select what to repair
 
-## Add your files
-
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
-
+#### 1a. Tracking plots for all cells
+Prepare FEDRA
 ```
-cd existing_repo
-git remote add origin https://gitlab.cern.ch/vacharit/emurepair.git
-git branch -M master
-git push -uf origin master
+source /afs/cern.ch/user/s/snd2cern/public/enter_sndsw.sh
+source /afs/cern.ch/user/s/snd2cern/public/fedraload.sh
 ```
+Launch script 
 
-## Integrate with your tools
+`source check_t_all.sh <brick_cells_dir>`
 
-- [ ] [Set up project integrations](https://gitlab.cern.ch/vacharit/emurepair/-/settings/integrations)
+e.g. `source check_t_all.sh /eos/experiment/sndlhc/emulsionData/2022/emureco_CERN/RUN2/b000022/cells`
 
-## Collaborate with your team
+The plots will be saved in the current directory
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+#### 1b. Brick status table 
 
-## Test and Deploy
+Prepare venv
+```
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+Launch script
 
-Use the built-in continuous integration in GitLab.
+`python brick_status.py <brick_cells_dir>`
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+e.g. `python brick_status.py /eos/experiment/sndlhc/emulsionData/2022/emureco_Napoli/RUN1/b000123/cells`
 
-***
+The script generates:
+- A brick-wide quality heatmap: `b000XXX_cell_grid_sizes.png`
+- Four CSV files categorizing cell quality: `white.csv`, `yellow.csv`, `orange.csv`, `red.csv`
 
-# Editing this README
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+Inspect the table **together with tracking plots from previous step.**
 
-## Suggestions for a good README
+Using the .csv files create a `cells_to_repair.csv` for the cells you want to create. Should have 2 columns with this format:
+cell,broken_plates
+cell_110_110,p005
+cell_120_40,p017
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+e.g. if you want to repair all red cells:
+`cp red.csv cells_to_repair.csv`
 
-## Name
-Choose a self-explaining name for your project.
+**But it is better to inspect them individually, with the table as a reference, while making your own list of the cells that are worth repairing.**
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+The `cells_to_repair.csv` uses a comma to separate the cell name and a space-separated list of problematic plates.
+Example:
+cell_110_110,p005
+cell_30_30,p006 p012
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+#### 1c. Create `.tar.gz` for target cells
+`tar_cells.sh cells_to_repair.csv`
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+### 2. Repair with condor
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+#### 2a. Generate repair.sub
+`./generate_repair.sh cells_to_repair.csv`
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+#### 2b. Inspect and submit repair.sub
+The repair sub requests from condor some disk space and RAM. You can optimize this if you consider previous attempts with `condor_q -analyse`. Start with a single volume cell in your .csv
+`condor_submit repair.sub`
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
