@@ -57,6 +57,7 @@ e.g. `python brick_status.py /eos/experiment/sndlhc/emulsionData/2022/emureco_Na
 The script generates:
 - A brick-wide quality heatmap: `b000XXX_cell_grid_sizes.png`
 - Four CSV files categorizing cell quality: `white.csv`, `yellow.csv`, `orange.csv`, `red.csv`
+![brick_status](b000022_cell_grid_sizes.png)
 
 
 Inspect the table **together with tracking plots from previous step.**
