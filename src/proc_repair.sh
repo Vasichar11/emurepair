@@ -17,23 +17,35 @@ if [ "$do_align" == 1 ]; then
         mv ${brick}.0.0.0.set.root ${brick}.0.0.0.set.bad.root
     fi
 
-    # rename all bad plates
+    echo "📋 Received plate list: ${plates[*]}"
+
     for plate in "${plates[@]}"; do
-        echo "Exclude plate $plate from brick $brick"
+        echo "➡️  Handling input: '$plate'"
+
+        # Debug type check
+        if ! [[ "$plate" =~ ^[0-9]+$ ]]; then
+            echo "⚠️  Skipping invalid plate: '$plate' — not a numeric value"
+            continue
+        fi
+
+        echo "✅ Valid plate number: $plate"
 
         plate_dir="p$(printf "%03d" "$plate")"
         if [[ -d "$plate_dir" && ! -d "${plate_dir}_bad" ]]; then
-            echo "Renaming $plate_dir → ${plate_dir}_bad"
+            echo "📦 Renaming $plate_dir → ${plate_dir}_bad"
             mv "$plate_dir" "${plate_dir}_bad"
         else
-            echo "Plate directory $plate_dir not found or already renamed."
+            echo "ℹ️  Plate directory $plate_dir not found or already renamed."
         fi
 
-        echo "Aligning with plates $((plate+1)) and $((plate-1))"
+        next=$((plate+1))
+        prev=$((plate-1))
+        echo "🔁 Aligning with plates $next and $prev"
 
         makescanset -set=${brick}.0.0.0 -from_plate=57 -to_plate=1 -dzbase=195
         cp align_1.rootrc align.rootrc
-        /usr/bin/time -v emalign -A=${brick}.$((plate+1)).0.0 -B=${brick}.$((plate-1)).0.0 -new -v=2
+        echo "▶️ emalign -A=${brick}.${next}.0.0 -B=${brick}.${prev}.0.0"
+        /usr/bin/time -v emalign -A=${brick}.${next}.0.0 -B=${brick}.${prev}.0.0 -new -v=2
 
         makescanset -set=${brick}.0.0.0 -from_plate=57 -to_plate=1 -dzbase=195
         cp align_2.rootrc align.rootrc
