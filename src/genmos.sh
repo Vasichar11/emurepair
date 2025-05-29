@@ -1,0 +1,2 @@
+seq 1 9 | xargs -i -P 15 bash -c 'echo check_mos 123.{}.0.0 && root -l -b -q p00{}/123.{}.0.0.mos.root check_mos.C\({}\)'
+seq 10 57 | xargs -i -P 15 bash -c 'echo check_mos 123.{}.0.0 && root -l -b -q p0{}/123.{}.0.0.mos.root check_mos.C\({}\)'
