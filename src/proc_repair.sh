@@ -1,9 +1,10 @@
 #!/bin/bash
 set -e
 
-brick=$1
+brick_full=$1      # e.g. b000123
+brick=$(echo "$brick_full" | sed 's/^b0*//')  # → 123
 shift
-plates=("$@")  # all remaining arguments (plates)
+plates=("$@")
 
 do_align=1
 do_track=1
