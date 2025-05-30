@@ -1,0 +1,12 @@
+Running on host: b9p13p0054.cern.ch
+Running in directory: /pool/condor/dir_1033124
+Loading FEDRA environment
+Set up SND environment
+search libraries in slc9_x86-64
+Set up FEDRA environment
+Tar file: cell_120_40_b000123.tar.gz
+Cell: cell_120_40
+Brick: b000123
+Broken plates: p017
+Fetching tarball from EOS...
+Unpacking

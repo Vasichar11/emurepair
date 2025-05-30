@@ -1,0 +1,36 @@
+WARNING: not updating modulefiles
+Loading sndsw/latest
+  Loading requirement: BASE/1.0
+Currently Loaded Modulefiles:
+ 1) BASE/1.0 <aL>   2) sndsw/latest  
+
+Key:
+<module-tag>  <aL>=auto-loaded  
+Use alienv list to list loaded modules. Use exit to exit this environment.
+bash: cannot set terminal process group (1): Inappropriate ioctl for device
+bash: no job control in this shell
+[vacharit@b9p29p3838 dir_1821058]$ exit
+Command exited with non-zero status 1
+	Command being timed: "emalign -A=123.17.0.0 -B=123.15.0.0 -new -v=2"
+	User time (seconds): 688.20
+	System time (seconds): 2.39
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:37.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 704588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1244
+	Minor (reclaiming a frame) page faults: 286654
+	Voluntary context switches: 13889
+	Involuntary context switches: 1473
+	Swaps: 0
+	File system inputs: 2680
+	File system outputs: 1104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

@@ -1,0 +1,18 @@
+Running on host: b9p15p9930.cern.ch
+Running in directory: /pool/condor/dir_153907
+Loading FEDRA environment
+Set up SND environment
+search libraries in slc9_x86-64
+Set up FEDRA environment
+Tar file: cell_140_160_b000123.tar.gz
+Cell: cell_140_160
+Brick: b000123
+Broken plates: p038
+Fetching tarball from EOS...
+Unpacking
+🔧 Preparing cell...
+Running proc_repair.sh b000123 038
+🔧 Running alignment for brick 123
+📋 Received plate list: 038
+➡️  Handling input: '038'
+✅ Valid plate number: 038

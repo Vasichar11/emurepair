@@ -1,0 +1,231 @@
+Running on host: b9p29p3838.cern.ch
+Running in directory: /pool/condor/dir_1821058
+Loading FEDRA environment
+Set up SND environment
+search libraries in slc9_x86-64
+Set up FEDRA environment
+Tar file: cell_60_160_b000123.tar.gz
+Cell: cell_60_160
+Brick: b000123
+Broken plates: p020
+Fetching tarball from EOS...
+Unpacking
+🔧 Preparing cell...
+Running proc_repair.sh b000123 020
+🔧 Running alignment for brick 123
+📋 Received plate list: 020
+➡️  Handling input: '020'
+✅ Valid plate number: 020
+📦 Renaming p016 → p016_bad
+🔁 Aligning with plates 17 and 15
+makescanset     :  for id 000123.0.0.0
+EdbScanSet::MakeNominalSet: 000123.0.0.0
+ReadScanSet     : Successfully read EdbScanSet from ../b000123/b000123.0.0.0.set.root
+ReadPiecePar    : ERROR open file: ../b000123/p057/123.57.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p056/123.56.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p055/123.55.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p054/123.54.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p053/123.53.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p052/123.52.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p051/123.51.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p050/123.50.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p049/123.49.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p048/123.48.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p047/123.47.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p046/123.46.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p045/123.45.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p044/123.44.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p043/123.43.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p042/123.42.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p041/123.41.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p040/123.40.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p039/123.39.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p038/123.38.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p037/123.37.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p036/123.36.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p035/123.35.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p034/123.34.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p033/123.33.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p032/123.32.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p031/123.31.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p030/123.30.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p029/123.29.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p028/123.28.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p027/123.27.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p026/123.26.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p025/123.25.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p024/123.24.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p023/123.23.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p022/123.22.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p021/123.21.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p020/123.20.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p019/123.19.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p018/123.18.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p017/123.17.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p015/123.15.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p014/123.14.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p013/123.13.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p012/123.12.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p011/123.11.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p010/123.10.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p009/123.9.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p008/123.8.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p007/123.7.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p006/123.6.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p005/123.5.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p004/123.4.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p003/123.3.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p002/123.2.0.0.par
+ReadPiecePar    : ERROR open file: ../b000123/p001/123.1.0.0.par
+ReadScanSet     : Successfully read EdbScanSet from ../b000123/b000123.0.0.0.set.root
+ReadScanSet     : Successfully read EdbScanSet from ../b000123/b000123.0.0.0.set.root
+ReadPiecePar    : ERROR open file: ../b000123/AFF/123.17.0.0_123.15.0.0.aff.par
+ReadAFFtoLayer  : file ../b000123/AFF/123.17.0.0_123.15.0.0.aff.par do not found...
+ReadScanSet     : Successfully read EdbScanSet from ../b000123/b000123.0.0.0.set.root
+EdbScanSet: 000123.0.0.0
+Brick 123 with 57 plates:
+ 57          0.00        1.000000  0.000000  0.000000  1.000000        0.000000        0.000000
+ 56      -1329.75        1.000240 -0.003546  0.003457  0.999848     2237.188477     -167.675995
+ 55      -2635.93        1.000327 -0.003044  0.003104  0.999881      219.801514     -230.743042
+ 54      -3961.10        1.000218 -0.009391  0.009384  1.000015     1767.637695    -1291.166870
+ 53      -5294.21        1.000261 -0.005175  0.004738  0.999799     1115.600830    -1278.471191
+ 52      -6578.69        1.000196 -0.002487  0.001818  0.999696     1646.024170     -150.770020
+ 51      -7905.52        1.000348  0.000590 -0.001289  0.999732     1227.254639      -18.849121
+ 50      -9225.94        0.999595 -0.008937  0.007693  1.000326      276.494690     -401.883148
+ 49     -10493.39        1.000168  0.000149 -0.000977  1.000174     1724.233643    -1302.675293
+ 48     -11829.98        1.000323 -0.004515  0.003695  1.000143      654.663818     -342.602173
+ 47     -13159.43        0.999837 -0.002688  0.002268  1.000077     1879.933594      323.763733
+ 46     -14520.29        1.000008 -0.005887  0.005619  1.000235     1586.551758    -1220.268066
+ 45     -15798.16        1.000041 -0.000171 -0.000146  1.000323     1558.161011    -1123.866455
+ 44     -17102.21        0.999964 -0.005573  0.005007  1.000165      769.350342    -1435.811035
+ 43     -18436.40        1.000138 -0.003481  0.002723  1.000123     1768.823730    -1183.029053
+ 42     -19782.89        0.999959 -0.003046  0.002387  0.999884     1339.958252     -295.963989
+ 41     -21115.71        0.999834 -0.006094  0.005111  0.999757     1517.623169    -1327.432251
+ 40     -22411.42        0.999811 -0.002321  0.001862  0.998786      987.399719      808.769165
+ 39     -23736.47        0.999896 -0.005765  0.005166  0.998687     1899.796387    -1098.614380
+ 38     -25080.67        0.999347 -0.007211  0.006277  0.998767     1694.121582      688.687256
+ 37     -26457.57        0.999047 -0.002813  0.002031  0.997333     1574.663208     -373.589172
+ 36     -27787.15        0.998851 -0.005961  0.004880  0.997306     1617.830688      598.413025
+ 35     -29134.17        0.998857 -0.010845  0.009797  0.996993     2148.862549     -313.907715
+ 34     -30464.87        0.998884  0.000032 -0.000923  0.997566     1957.854248    -1027.741455
+ 33     -31767.90        0.999002 -0.008023  0.007570  0.997339     1997.422241     -809.325623
+ 32     -33059.73        0.998872  0.002236 -0.002937  0.997803      760.039795      181.248901
+ 31     -34388.58        0.998627 -0.003177  0.002845  0.998009     2304.796875      304.773804
+ 30     -35710.39        0.998651 -0.006561  0.006046  0.997569     2394.169189      979.312988
+ 29     -37041.25        0.998579  0.004620 -0.004661  0.998115      736.192871      353.376953
+ 28     -38396.80        0.998764 -0.014037  0.014132  0.997651     1352.517334     -859.437744
+ 27     -39766.82        0.999174 -0.003815  0.003792  0.997858     2025.715454     -622.761353
+ 26     -41156.08        0.998591 -0.004518  0.004890  0.997996     1421.183838     -378.819214
+ 25     -42544.19        0.998937 -0.007655  0.008253  0.998156     1474.288574     -454.651093
+ 24     -43902.16        0.999472 -0.006778  0.007314  0.998221     2069.212646     1320.591553
+ 23     -45254.00        0.999552 -0.007824  0.008242  0.998184     1162.722412      453.508423
+ 22     -46587.03        0.999919 -0.005806  0.006491  0.998219     1752.851318     -133.802185
+ 21     -47994.21        1.000363 -0.000352  0.001225  0.997831     1406.109619      849.125000
+ 20     -47994.21        1.000314 -0.009117  0.010012  0.997790      841.536133     -996.411621
+ 19     -47994.21        1.000252 -0.014125  0.015033  0.997732      993.015869     -444.019897
+ 18     -49379.09        1.000564  0.000861 -0.000117  0.998451     1487.556885      376.949982
+ 17     -50664.05        1.000311  0.006546 -0.005758  0.998264     1603.803467     1147.984741
+ 16     -51964.05        1.000311  0.006546 -0.005758  0.998264     1603.803467     1147.984741
+ 15     -53264.05        1.000311  0.006546 -0.005758  0.998264     1603.803467     1147.984741
+ 14     -54670.49        1.000534  0.014918 -0.014452  0.997726      940.262451     3503.422852
+ 13     -56038.51        1.000706  0.018361 -0.018064  0.997926      632.295288     1942.092773
+ 12     -57369.87        1.000760  0.009906 -0.009916  0.998422      867.960083     1222.001465
+ 11     -58739.03        1.001086  0.012355 -0.011825  0.998029     1774.633057     1427.537109
+ 10     -60087.48        1.001279  0.005789 -0.005357  0.998209     1507.687378     2375.938477
+  9     -61440.62        1.001051  0.013216 -0.013075  0.998278      754.081787     1633.939453
+  8     -62734.52        1.000975  0.009607 -0.009487  0.998113     2073.525879     1247.007202
+  7     -64092.27        1.001240  0.019057 -0.019060  0.997881     1932.643921     1275.613403
+  6     -65407.46        1.001605  0.016144 -0.015929  0.998137     1753.592163     2122.625488
+  5     -66705.36        1.001738  0.015227 -0.014454  0.998059      951.707947     1250.564697
+  4     -68009.23        1.001719  0.005225 -0.005052  0.997909     1347.126465     1391.354370
+  3     -69332.93        1.001160  0.013821 -0.013683  0.997361      870.370361     2879.637207
+  2     -70651.65        1.001538  0.026081 -0.025745  0.997284     1211.956665     1689.250977
+  1     -72004.52        1.001118  0.016481 -0.015595  0.996953      982.473450     2390.490234
+for this brick 56 identifiers are defined:
+000123.57.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.56.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.55.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.54.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.53.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.52.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.51.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.50.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.49.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.48.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.47.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.46.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.45.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.44.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.43.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.42.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.41.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.40.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.39.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.38.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.37.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.36.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.35.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.34.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.33.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.32.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.31.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.30.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.29.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.28.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.27.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.26.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.25.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.24.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.23.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.22.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.21.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.20.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.19.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.18.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.17.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.15.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.14.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.13.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.12.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.11.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.10.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.9.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.8.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.7.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.6.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.5.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.4.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.3.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.2.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+000123.1.0.0  shr1/base/shr2 = 1.000 / 195.0 / 1.000
+▶️ emalign -A=123.17.0.0 -B=123.15.0.0
+
+----------------------------------------------------------------------------
+align  123.17.0.0 and  123.15.0.0
+----------------------------------------------------------------------------
+
+ReadScanSet     : Successfully read EdbScanSet from ../b000123/b000123.0.0.0.set.root
+EdbCouplesTree::GetCPData: select 107219 of 889794 segments by cut (eCHI2P<1.8&&s.eW>10&&eN1==1&&eN2==1&&s.Theta()>0.1&&s.Theta()<0.5)&&(1) ; 0 erased by mask
+EdbCouplesTree::GetCPData: select 110209 of 917440 segments by cut (eCHI2P<1.8&&s.eW>10&&eN1==1&&eN2==1&&s.Theta()>0.1&&s.Theta()<0.5)&&(1) ; 0 erased by mask
+EdbAffine2D:   1.000000  0.000000  0.000000  1.000000     0.000000    -0.000122
+EdbPlateAlignment::Align: pattern 1 with 107219 in limits x:(    53793.96     66138.59) y:(   153749.55    166203.39)
+EdbPlateAlignment::Align: pattern 2 with 110209 in limits x:(    53792.30     66134.74) y:(   153752.81    166204.41)
+DubletsFilterOut: miss: 0 wrong: 0
+DubletsFilterOut: 12 segments discarded with DX,DY,DTX,DTY: (  5.0000   5.0000 0.00300 0.00300) checkview =0
+DubletsFilterOut: miss: 0 wrong: 0
+DubletsFilterOut: 0 segments discarded with DX,DY,DTX,DTY: (  5.0000   5.0000 0.00300 0.00300) checkview =0
+CoarseAl        : DVsame: 1500.00 1500.00  0.01500  0.01500
+CoarseAl        : 1184 coins with peak of 284/100.657 with offsets (dx:dy:dz:dphi): -365.79  -26.56 -2604.71   0.002  with patterns of: 107219 110209
+FineAl          : peak of 531 with offsets (dx:dy:dz:dphi): -367.34  -25.42 -2608.29   0.002  with patterns of: 107219 110209
+FineAl          : peak of 546 with offsets (dx:dy:dz:dphi): -368.60  -24.09 -2610.45   0.002  with patterns of: 107219 110209
+FineAl          : peak of 553 with offsets (dx:dy:dz:dphi): -369.65  -23.14 -2610.95   0.002  with patterns of: 107219 110209
+FineAlAff       : peak of 573  with patterns of: 107219 110209
+FineAlAff       : peak of 575  with patterns of: 107219 110209
+FineAlAff       : peak of 579  with patterns of: 107219 110209
+Alignment Report: Coarse OK: 1184 coins with peak of 284/100.657
+Alignment Report: Fine   OK: 578 coins inside (  56.0   56.0) with angular acc: ( 0.015  0.015)
+Alignment Report: Nfinal=   579    Peak:   284/100.657    dx,dy,dz = -370.137  -23.125 -2610.952
+Alignment Report: Save to file ../b000123/AFF/123.17.0.0_123.15.0.0.al.root
+Alignment Report: xmax-xmin: 14635.960938 (66928.257812-52292.296875) ymax-ymin: 14743.625000 (167330.750000-152587.125000)
+EdbCouplesTree::InitCouplesTree: create new tree couples in ../b000123/AFF/123.17.0.0_123.15.0.0.al.root
+UpdateAFFPar    : ../b000123/AFF/123.17.0.0_123.15.0.0.aff.par 

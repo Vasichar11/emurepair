@@ -1,0 +1,45 @@
+000 (5391132.006.000) 05/29 15:38:45 Job submitted from host: <188.185.125.71:9618?addrs=188.185.125.71-9618+[2001-1458-d00-4a--100-15e]-9618&alias=bigbird28.cern.ch&noUDP&sock=schedd_2239_58a3>
+...
+040 (5391132.006.000) 05/29 15:41:50 Started transferring input files
+	Transferring to host: <128.142.51.209:9618?addrs=128.142.51.209-9618+[2001-1458-301-3--100-e]-9618&alias=b9g02p0891.cern.ch&noUDP&sock=slot1_4_395281_f923_40703>
+...
+001 (5391132.006.000) 05/29 15:41:50 Job executing on host: <128.142.51.209:9618?addrs=128.142.51.209-9618+[2001-1458-301-3--100-e]-9618&alias=b9g02p0891.cern.ch&noUDP&sock=startd_7846_4828>
+	SlotName: slot1_4@b9g02p0891.cern.ch
+	CondorScratchDir = "/pool/condor/dir_2675429"
+	Cpus = 8
+	Disk = 66562842
+	GPUs = 0
+	Memory = 24000
+...
+040 (5391132.006.000) 05/29 15:41:50 Finished transferring input files
+...
+006 (5391132.006.000) 05/29 15:41:58 Image size of job updated: 1788
+	2  -  MemoryUsage of job (MB)
+	1788  -  ResidentSetSize of job (KB)
+...
+006 (5391132.006.000) 05/29 15:42:16 Image size of job updated: 2492
+	3  -  MemoryUsage of job (MB)
+	2492  -  ResidentSetSize of job (KB)
+...
+040 (5391132.006.000) 05/29 15:42:16 Started transferring output files
+...
+040 (5391132.006.000) 05/29 15:42:16 Finished transferring output files
+...
+005 (5391132.006.000) 05/29 15:42:16 Job terminated.
+	(1) Normal termination (return value 1)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	288  -  Run Bytes Sent By Job
+	1583  -  Run Bytes Received By Job
+	288  -  Total Bytes Sent By Job
+	1583  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        8         8 
+	   Disk (KB)            :       27 66560000  66562842 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        3    24000     24000 
+
+	Job terminated of its own accord at 2025-05-29T13:42:16Z with exit-code 1.
+...

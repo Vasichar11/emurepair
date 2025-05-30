@@ -1,0 +1,6 @@
+🔧 Preparing vertexing for cell_100_110
+Set up SND environment
+search libraries in slc9_x86-64
+Set up FEDRA environment
+▶️ Running: emvertex -set=123.0.0.0 -v=2
+✅ Done: Output for cell_100_110 is in /eos/experiment/sndlhc/users/vacharit/emureco/condor_outputs_local/cell_100_110/

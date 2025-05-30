@@ -2,7 +2,7 @@
 set -e
 
 if [ $# -ne 1 ]; then
-  echo "Usage: $0 cells_to_repair.csv"
+  echo "Usage: $0 cells.csv"
   exit 1
 fi
 
