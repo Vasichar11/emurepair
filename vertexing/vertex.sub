@@ -8,9 +8,9 @@ Log        = logs/$(CELL).condor.log
 Output     = logs/$(CELL).out
 Error      = logs/$(CELL).err
 
-RequestCpus = 1
-RequestMemory = 23000
-RequestDisk = 66560000
-+JobFlavour = "workday"
+request_cpus    = 1
+request_memory  = 4GB
+request_disk    = 5GB
++JobFlavour     = "workday"
 
-queue CELL from cells.txt
+queue CELL from cells.txt   
