@@ -3,7 +3,7 @@
 
 CELL=$1
 BRICK=123
-EOS_INPUT=/eos/experiment/sndlhc/emulsionData/2022/emureco_Napoli/RUN1/b000123/cells
+EOS_INPUT=/eos/experiment/sndlhc/emulsionData/emureco_Napoli/RUN1/b000123/cells
 EOS_OUTPUT=/eos/experiment/sndlhc/users/vacharit/emureco/condor_outputs_local/vertexing
 WORKDIR=$TMPDIR/${CELL}
 LOGNAME=${CELL}_vertexing.log

@@ -1,0 +1,16 @@
+Executable = vertex.sh.old
+Arguments = $(CELL)
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+transfer_output_files = ""
+
+Log        = logs/$(CELL).condor.log
+Output     = logs/$(CELL).out
+Error      = logs/$(CELL).err
+
+request_cpus    = 1
+request_memory  = 4GB
+request_disk    = 5GB
++JobFlavour     = "workday"
+
+queue CELL from cell.txt   

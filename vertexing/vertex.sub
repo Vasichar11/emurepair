@@ -13,4 +13,4 @@ request_memory  = 4GB
 request_disk    = 5GB
 +JobFlavour     = "workday"
 
-queue CELL from cells.txt   
+queue CELL from cell.txt   

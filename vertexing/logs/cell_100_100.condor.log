@@ -47,3 +47,168 @@
 
 	Job terminated of its own accord at 2025-06-02T22:48:43Z with exit-code 0.
 ...
+000 (5694995.000.000) 06/25 01:05:36 Job submitted from host: <188.185.125.71:9618?addrs=188.185.125.71-9618+[2001-1458-d00-4a--100-15e]-9618&alias=bigbird28.cern.ch&noUDP&sock=schedd_2239_58a3>
+...
+040 (5694995.000.000) 06/25 01:10:31 Started transferring input files
+	Transferring to host: <188.184.185.91:9618?addrs=188.184.185.91-9618+[2001-1458-301-52--100-5a]-9618&alias=b9g37p2905.cern.ch&noUDP&sock=slot1_7_1000747_8b10_7048>
+...
+040 (5694995.000.000) 06/25 01:10:31 Finished transferring input files
+...
+001 (5694995.000.000) 06/25 01:10:31 Job executing on host: <188.184.185.91:9618?addrs=188.184.185.91-9618+[2001-1458-301-52--100-5a]-9618&alias=b9g37p2905.cern.ch&noUDP&sock=startd_1000709_b792>
+	SlotName: slot1_7@b9g37p2905.cern.ch
+	CondorScratchDir = "/pool/condor/dir_2804809"
+	Cpus = 2
+	Disk = 5245669
+	GPUs = 0
+	Memory = 6000
+...
+006 (5694995.000.000) 06/25 01:10:36 Image size of job updated: 164
+	0  -  MemoryUsage of job (MB)
+	0  -  ResidentSetSize of job (KB)
+...
+040 (5694995.000.000) 06/25 01:10:36 Started transferring output files
+...
+040 (5694995.000.000) 06/25 01:10:36 Finished transferring output files
+...
+005 (5694995.000.000) 06/25 01:10:37 Job terminated.
+	(1) Normal termination (return value 2)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	265  -  Run Bytes Sent By Job
+	1313  -  Run Bytes Received By Job
+	265  -  Total Bytes Sent By Job
+	1313  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        2         2 
+	   Disk (KB)            :       29  5242880   5245669 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        0     6000      6000 
+	   TimeExecute (s)      :        5                    
+	   TimeSlotBusy (s)     :        8                    
+
+	Job terminated of its own accord at 2025-06-24T23:10:36Z with exit-code 2.
+...
+000 (5694997.000.000) 06/25 01:13:13 Job submitted from host: <188.185.125.71:9618?addrs=188.185.125.71-9618+[2001-1458-d00-4a--100-15e]-9618&alias=bigbird28.cern.ch&noUDP&sock=schedd_2239_58a3>
+...
+040 (5694997.000.000) 06/25 01:15:30 Started transferring input files
+	Transferring to host: <188.184.185.91:9618?addrs=188.184.185.91-9618+[2001-1458-301-52--100-5a]-9618&alias=b9g37p2905.cern.ch&noUDP&sock=slot1_7_1000747_8b10_7050>
+...
+040 (5694997.000.000) 06/25 01:15:30 Finished transferring input files
+...
+001 (5694997.000.000) 06/25 01:15:30 Job executing on host: <188.184.185.91:9618?addrs=188.184.185.91-9618+[2001-1458-301-52--100-5a]-9618&alias=b9g37p2905.cern.ch&noUDP&sock=startd_1000709_b792>
+	SlotName: slot1_7@b9g37p2905.cern.ch
+	CondorScratchDir = "/pool/condor/dir_2805558"
+	Cpus = 2
+	Disk = 5245670
+	GPUs = 0
+	Memory = 6000
+...
+006 (5694997.000.000) 06/25 01:15:44 Image size of job updated: 71448
+	70  -  MemoryUsage of job (MB)
+	71448  -  ResidentSetSize of job (KB)
+...
+006 (5694997.000.000) 06/25 01:20:45 Image size of job updated: 2535704
+	2477  -  MemoryUsage of job (MB)
+	2535704  -  ResidentSetSize of job (KB)
+...
+006 (5694997.000.000) 06/25 01:25:45 Image size of job updated: 2550284
+	2491  -  MemoryUsage of job (MB)
+	2550284  -  ResidentSetSize of job (KB)
+...
+006 (5694997.000.000) 06/25 01:30:45 Image size of job updated: 2571384
+	2512  -  MemoryUsage of job (MB)
+	2571384  -  ResidentSetSize of job (KB)
+...
+006 (5694997.000.000) 06/25 01:31:42 Image size of job updated: 2575916
+	2512  -  MemoryUsage of job (MB)
+	2571384  -  ResidentSetSize of job (KB)
+...
+040 (5694997.000.000) 06/25 01:31:42 Started transferring output files
+...
+040 (5694997.000.000) 06/25 01:31:42 Finished transferring output files
+...
+005 (5694997.000.000) 06/25 01:31:42 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:15:38, Sys 0 00:00:09  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:15:38, Sys 0 00:00:09  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	698  -  Run Bytes Sent By Job
+	1308  -  Run Bytes Received By Job
+	698  -  Total Bytes Sent By Job
+	1308  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       1.00        2         2 
+	   Disk (KB)            : 2517876     5242880   5245670 
+	   GPUs                 :                             0 
+	   Memory (MB)          :    2512        6000      6000 
+	   TimeExecute (s)      :     972                       
+	   TimeSlotBusy (s)     :     972                       
+
+	Job terminated of its own accord at 2025-06-24T23:31:42Z with exit-code 0.
+...
+000 (5695020.000.000) 06/25 01:43:12 Job submitted from host: <188.185.125.71:9618?addrs=188.185.125.71-9618+[2001-1458-d00-4a--100-15e]-9618&alias=bigbird28.cern.ch&noUDP&sock=schedd_2239_58a3>
+...
+040 (5695020.000.000) 06/25 01:45:48 Started transferring input files
+	Transferring to host: <128.142.33.18:9618?addrs=128.142.33.18-9618+[2001-1458-301-53--100-3f]-9618&alias=b9g34p6562.cern.ch&noUDP&sock=slot1_13_6690_75c9_29867>
+...
+040 (5695020.000.000) 06/25 01:45:48 Finished transferring input files
+...
+001 (5695020.000.000) 06/25 01:45:48 Job executing on host: <128.142.33.18:9618?addrs=128.142.33.18-9618+[2001-1458-301-53--100-3f]-9618&alias=b9g34p6562.cern.ch&noUDP&sock=startd_5945_5a9f>
+	SlotName: slot1_13@b9g34p6562.cern.ch
+	CondorScratchDir = "/pool/condor/dir_3459908"
+	Cpus = 2
+	Disk = 5245587
+	GPUs = 0
+	Memory = 6000
+...
+006 (5695020.000.000) 06/25 01:46:02 Image size of job updated: 69412
+	68  -  MemoryUsage of job (MB)
+	69412  -  ResidentSetSize of job (KB)
+...
+006 (5695020.000.000) 06/25 01:51:03 Image size of job updated: 69432
+	68  -  MemoryUsage of job (MB)
+	69412  -  ResidentSetSize of job (KB)
+...
+006 (5695020.000.000) 06/25 01:56:03 Image size of job updated: 2561200
+	2502  -  MemoryUsage of job (MB)
+	2561200  -  ResidentSetSize of job (KB)
+...
+006 (5695020.000.000) 06/25 02:01:03 Image size of job updated: 2607324
+	2547  -  MemoryUsage of job (MB)
+	2607324  -  ResidentSetSize of job (KB)
+...
+006 (5695020.000.000) 06/25 02:06:03 Image size of job updated: 2646844
+	2585  -  MemoryUsage of job (MB)
+	2646844  -  ResidentSetSize of job (KB)
+...
+006 (5695020.000.000) 06/25 02:06:13 Image size of job updated: 2942496
+	2585  -  MemoryUsage of job (MB)
+	2646844  -  ResidentSetSize of job (KB)
+...
+040 (5695020.000.000) 06/25 02:06:13 Started transferring output files
+...
+040 (5695020.000.000) 06/25 02:06:13 Finished transferring output files
+...
+005 (5695020.000.000) 06/25 02:06:13 Job terminated.
+	(1) Normal termination (return value 4)
+		Usr 0 00:17:45, Sys 0 00:01:42  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:17:45, Sys 0 00:01:42  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	788  -  Run Bytes Sent By Job
+	1020  -  Run Bytes Received By Job
+	788  -  Total Bytes Sent By Job
+	1020  -  Total Bytes Received By Job
+	Partitionable Resources :       Usage  Request Allocated 
+	   Cpus                 :        0.99        2         2 
+	   Disk (KB)            : 46206857     5242880   5245587 
+	   GPUs                 :                              0 
+	   Memory (MB)          :     2585        6000      6000 
+	   TimeExecute (s)      :     1225                       
+	   TimeSlotBusy (s)     :     1226                       
+
+	Job terminated of its own accord at 2025-06-25T00:06:13Z with exit-code 4.
+...
