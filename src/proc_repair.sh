@@ -30,7 +30,7 @@ if [ "$do_align" == 1 ]; then
             cp $align_rc align.rootrc
             next=$((plate_num + 1))
             prev=$((plate_num - 1))
-            /usr/bin/time -v emalign -A=${brick}.${next}.0.0 -B=${brick}.${prev}.0.0 -new -v=2
+            /usr/bin/time -v emalign -A=${brick}.${next}.0.0 -B=${brick}.${prev}.0.0 -new -v=2 || true # Ignore errors temporarily (because it exits in condor)
         done
     done
 
@@ -66,3 +66,5 @@ if [ "$do_vertex" == 1 ]; then
     /usr/bin/time -v emvertex -set=${brick}.0.0.0 -v=2 > out/vertex.txt 2>&1
     cat vertex.rootrc >> out/vertex.txt
 fi
+
+exit 0

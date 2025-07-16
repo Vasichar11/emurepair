@@ -13,4 +13,4 @@ RequestDisk = 66560000
 RequestMemory = 23000
 +JobFlavour = "workday"
 
-Queue tarfile, broken from repair_jobs.list
+Queue tarfile, broken from repair.list
