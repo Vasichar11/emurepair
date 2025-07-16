@@ -1,16 +1,38 @@
 Executable = run_repair.sh
-Arguments = $(tarfile) $(broken)
+
+BRICK = 123
+BRICKFOLDER = b$INT(BRICK,%06d)
+
+INPUT_EOS_DIR = /eos/experiment/sndlhc/emulsionData/emureco_Napoli/RUN1/$(BRICKFOLDER)/cells
+
+CELLFOLDER = cell_$(X)_$(Y)
+CELLPATH = $(INPUT_EOS_DIR)/$(CELLFOLDER)
+
+OUTTAR = $(CELLFOLDER)_$(BRICKFOLDER)_out.tar.gz
+
+Arguments = $(X) $(Y) $(BRICK) $(BROKEN)
+
+transfer_plugins = /eos/experiment/sndlhc/plugins/xrdcp_plugin.py
+
+transfer_input_files = root://eosuser.cern.ch/$(CELLPATH)/
+
+output_destination = root://eosuser.cern.ch//eos/experiment/sndlhc/users/vacharit/emureco/condor_output/
+
+transfer_output_files = $(OUTTAR)
+
 should_transfer_files = YES
 when_to_transfer_output = ON_EXIT
-transfer_output_files = ""
 
-Log    = logs/repair_$(tarfile).log
-Output = logs/repair_$(tarfile).out
-Error  = logs/repair_$(tarfile).err
+Log    = logs/repair_$(X)_$(Y).log
+Output = logs/repair_$(X)_$(Y).out
+Error  = logs/repair_$(X)_$(Y).err
 
++JobFlavour = "longlunch"
 RequestCpus = 1
-RequestDisk = 66560000
-RequestMemory = 23000
-+JobFlavour = "workday"
+request_memory = 3GB
+requirements = (OpSysAndVer =?= "AlmaLinux9")
+requirements = Machine =!= LastRemoteHost
+on_exit_remove          = (ExitBySignal == False) && ((ExitCode == 1) || (ExitCode == 0))
+max_retries             = 2
 
-Queue tarfile, broken from repair.list
+Queue X, Y, BROKEN from repair.list

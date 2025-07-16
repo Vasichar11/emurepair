@@ -1,10 +1,9 @@
 #!/bin/bash
 set -e
 
-brick_full=$1      # e.g. b000123
-brick=$(echo "$brick_full" | sed 's/^b0*//')  # 123
+brick=$1
 shift
-plates=("$@")      # All broken plate numbers (e.g. 27 or 6 12)
+plates=("$@")
 
 do_align=1
 do_track=1
