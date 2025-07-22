@@ -8,7 +8,7 @@ https://codimd.web.cern.ch/UBgwqCuoTj-4QGRt5Y8VLA#
 ### WHAT TO REPAIR
 | File/Dir | Description |
 |----------|-------------|
-| `src/check_t_all.sh` | Produce all brick tracking plots tr.png |
+| `check_t_all.sh` | Produce all brick tracking plots tr.png |
 | `brick_status.py` | Generates brick status table based ONLY on cell *.cp, *.mos filesize (adjusted to brick). This coincides many times with the actual issue seen in tr.png plots - Color coded (red: critical, orange: medium, yellow: slight) |
 | `requirements.txt` | Python dependencies for `brick_status.py` |
 | `red.csv` | CSV with `cell,broken_plates` - critical level|
@@ -40,7 +40,7 @@ Launch script
 
 `source check_t_all.sh <brick_cells_dir>`
 
-e.g. `source check_t_all.sh /eos/experiment/sndlhc/emulsionData/2022/emureco_CERN/RUN2/b000022/cells`
+e.g. `source check_t_all.sh /eos/experiment/sndlhc/emulsionData/emureco_CERN/RUN2/b000022/cells`
 
 The plots will be saved in the current directory
 
@@ -56,7 +56,7 @@ Launch script
 
 `python brick_status.py <brick_cells_dir>`
 
-e.g. `python brick_status.py /eos/experiment/sndlhc/emulsionData/2022/emureco_Napoli/RUN1/b000123/cells`
+e.g. `python brick_status.py /eos/experiment/sndlhc/emulsionData/emureco_Napoli/RUN1/b000123/cells`
 
 The script generates:
 - A brick-wide quality heatmap: `b000XXX_cell_grid_sizes.png`

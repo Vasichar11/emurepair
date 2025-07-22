@@ -1,10 +1,10 @@
 #!/bin/bash
-set -e
-
+#set -e # Stops execution on application errors, comment for now
+# ./proc_repair.sh b000123 27 12
 brick_full=$1      # e.g. b000123
-brick=$(echo "$brick_full" | sed 's/^b0*//')  # 123
+brick=$(echo "$brick_full" | sed 's/^b0*//')  # parsed, 123
 shift
-plates=("$@")      # All broken plate numbers (e.g. 27 or 6 12)
+plates=("$@")      # All broken plate numbers (e.g. 27 12)
 
 do_align=1
 do_track=1
@@ -37,6 +37,7 @@ if [ "$do_align" == 1 ]; then
 fi
 
 if [ "$do_track" == 1 ]; then
+    echo "=== STARTING TRACKING ==="
     makescanset -set=${brick}.0.0.0 -from_plate=57 -to_plate=1 -dzbase=195 -suff=mos.root > out/${brick}.0.0.0.mks_tr.txt 2>&1
     cp track_realign.rootrc track.rootrc
     /usr/bin/time -v emtra -set=${brick}.0.0.0 -v=2 -new > out/track_realign.txt 2>&1
@@ -63,6 +64,7 @@ if [ "$do_track" == 1 ]; then
 fi
 
 if [ "$do_vertex" == 1 ]; then
+    echo "=== STARTING VERTEXING ==="
     /usr/bin/time -v emvertex -set=${brick}.0.0.0 -v=2 > out/vertex.txt 2>&1
     cat vertex.rootrc >> out/vertex.txt
 fi
